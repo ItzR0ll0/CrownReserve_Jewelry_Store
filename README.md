@@ -1,6 +1,4 @@
-
-## Coords:
-     520.628601, 171.454941, 99.358276
+## R0ll0_3D
 
 <img width="1618" height="1059" alt="image" src="https://github.com/user-attachments/assets/e3151132-6565-4c3f-b714-31b1894e3b74" />
 <img width="1919" height="1007" alt="image" src="https://github.com/user-attachments/assets/0f53e6eb-bd15-4ab1-9824-d935d9f8f04b" />
@@ -19,5 +17,3 @@
 
 
 
-# Join R0ll0_3D discord to get alerted for new releases
-https://discord.gg/xafBKUCDcb
