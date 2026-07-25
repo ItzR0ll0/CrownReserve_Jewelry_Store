@@ -21,12 +21,3 @@ files {
 }
 
 data_file 'DLC_ITYP_REQUEST' 'stream/crown_reserve_manifest.ymf'
-
-escrow_ignore {
-    'stream/[vanilla]/*.ydr',
-    'stream/[vanilla]/*.ybn',
-    'stream/[vanilla]/*.ymap'
-}
-
-
-dependency '/assetpacks'
