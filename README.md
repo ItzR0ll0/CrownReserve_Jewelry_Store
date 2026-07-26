@@ -1,3 +1,6 @@
+# coords
+ -1223.090088, -793.384644, 17.198486
+
 
 <img width="1618" height="1059" alt="image" src="https://github.com/user-attachments/assets/e3151132-6565-4c3f-b714-31b1894e3b74" />
 <img width="1919" height="1007" alt="image" src="https://github.com/user-attachments/assets/0f53e6eb-bd15-4ab1-9824-d935d9f8f04b" />
